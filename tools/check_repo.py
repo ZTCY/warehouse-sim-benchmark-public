@@ -152,6 +152,13 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def canonical_text_sha256(path: Path) -> str:
+    """Hash text identically after Windows or Unix checkout normalization."""
+
+    data = path.read_bytes().replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+    return hashlib.sha256(data).hexdigest()
+
+
 def run(
     args: Iterable[str],
     *,
@@ -664,7 +671,7 @@ def check_readme_assets(root: Path, checker: Checker) -> None:
         "README asset manifest points at the wrong source config",
     )
     checker.require(
-        manifest.get("config_sha256") == sha256(config_path),
+        manifest.get("config_sha256") == canonical_text_sha256(config_path),
         "README gallery is stale: source config SHA256 changed",
     )
     expected_counts = {

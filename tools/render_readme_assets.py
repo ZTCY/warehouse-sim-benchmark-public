@@ -261,6 +261,13 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def canonical_text_sha256(path: Path) -> str:
+    """Hash source text identically on Windows and Unix checkouts."""
+
+    data = path.read_bytes().replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+    return hashlib.sha256(data).hexdigest()
+
+
 def display_layout(value: str) -> str:
     return value.replace("_", " ").upper()
 
@@ -1364,7 +1371,7 @@ def write_outputs(
         "schema_version": "warehouse-readme-assets-v1",
         "generator": "tools/render_readme_assets.py",
         "source_config": config_path.relative_to(REPO_ROOT).as_posix(),
-        "config_sha256": sha256(config_path),
+        "config_sha256": canonical_text_sha256(config_path),
         "counts": {
             "benchmark_complete": sum(
                 scene["benchmark_status"] == "benchmark_complete"
