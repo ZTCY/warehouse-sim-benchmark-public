@@ -1,0 +1,112 @@
+{
+  "schema_version": "controlled-solid-box-v1",
+  "dataset_id": "controlled-solid-box-smoke",
+  "seed": 20261130,
+  "split": "smoke",
+  "generator_version": "1.0.0",
+  "units": "metre",
+  "world_frame": {
+    "handedness": "right",
+    "up_axis": "+Z",
+    "ue_to_benchmark": {
+      "x": "+UE_X",
+      "y": "-UE_Y",
+      "z": "+UE_Z"
+    }
+  },
+  "capture": {
+    "width": 640,
+    "height": 480,
+    "horizontal_fov_deg": 60.0,
+    "views_per_scene": 8,
+    "arc_extent_deg": 90.0,
+    "elevation_deg": 22.0,
+    "closeup_margin": 0.95,
+    "minimum_adjacent_overlap": 0.6,
+    "rgb_format": "PNG8",
+    "depth_format": "EXR16F",
+    "mask_format": "PNG8-binary",
+    "camera_convention": "OpenCV camera-to-world, +X right, +Y down, +Z forward"
+  },
+  "scenes": [
+    {
+      "scene_id": "box",
+      "purpose": "single cuboid baseline",
+      "objects": [
+        {
+          "object_id": "box_000",
+          "class": "cuboid",
+          "dimensions_m": [0.60, 0.45, 0.40],
+          "position_m": [0.0, 0.0, 0.20],
+          "rotation_deg_xyz": [0.0, 0.0, 0.0]
+        }
+      ]
+    },
+    {
+      "scene_id": "long_aspect_box",
+      "purpose": "high-aspect-ratio cuboid",
+      "objects": [
+        {
+          "object_id": "long_box_000",
+          "class": "cuboid",
+          "dimensions_m": [1.20, 0.32, 0.28],
+          "position_m": [0.0, 0.0, 0.14],
+          "rotation_deg_xyz": [0.0, 0.0, 18.0]
+        }
+      ]
+    },
+    {
+      "scene_id": "rotated_tilted_box",
+      "purpose": "yaw and tilt with full solid volume",
+      "objects": [
+        {
+          "object_id": "tilted_box_000",
+          "class": "cuboid",
+          "dimensions_m": [0.78, 0.50, 0.34],
+          "position_m": [0.0, 0.0, 0.42],
+          "rotation_deg_xyz": [16.0, 7.0, 35.0]
+        }
+      ]
+    },
+    {
+      "scene_id": "stacked_boxes",
+      "purpose": "two vertically stacked solid cuboids",
+      "objects": [
+        {
+          "object_id": "stack_bottom_000",
+          "class": "cuboid",
+          "dimensions_m": [0.72, 0.52, 0.30],
+          "position_m": [-0.02, 0.0, 0.15],
+          "rotation_deg_xyz": [0.0, 0.0, 0.0]
+        },
+        {
+          "object_id": "stack_top_000",
+          "class": "cuboid",
+          "dimensions_m": [0.52, 0.38, 0.26],
+          "position_m": [0.02, 0.01, 0.43],
+          "rotation_deg_xyz": [0.0, 0.0, 12.0]
+        }
+      ]
+    },
+    {
+      "scene_id": "two_box_assembly",
+      "purpose": "two-object assembly with dissimilar aspect ratios",
+      "objects": [
+        {
+          "object_id": "assembly_a_000",
+          "class": "cuboid",
+          "dimensions_m": [0.62, 0.50, 0.40],
+          "position_m": [-0.36, 0.0, 0.20],
+          "rotation_deg_xyz": [0.0, 0.0, 0.0]
+        },
+        {
+          "object_id": "assembly_b_000",
+          "class": "cuboid",
+          "dimensions_m": [0.40, 0.32, 0.62],
+          "position_m": [0.20, 0.02, 0.31],
+          "rotation_deg_xyz": [0.0, 0.0, 22.0]
+        }
+      ]
+    }
+  ]
+}

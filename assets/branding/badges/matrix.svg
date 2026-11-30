@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="28" viewBox="0 0 194 28" role="img" aria-label="MATRIX: 3 / 20 COMPLETE">
+  <title>MATRIX: 3 / 20 COMPLETE</title>
+  <desc>Repository badge for MATRIX, value 3 / 20 COMPLETE.</desc>
+  <clipPath id="badge-matrix"><rect width="194" height="28" rx="7"/></clipPath>
+  <g clip-path="url(#badge-matrix)">
+    <rect width="66" height="28" fill="#0c171d"/>
+    <rect x="66" width="128" height="28" fill="#2E8B62"/>
+  </g>
+  <g font-family="Segoe UI,Verdana,sans-serif" font-size="11" font-weight="700" fill="#f5f8f3">
+    <text x="33.0" y="18" text-anchor="middle">MATRIX</text>
+    <text x="129.8" y="18" text-anchor="middle">3 / 20 COMPLETE</text>
+  </g>
+</svg>

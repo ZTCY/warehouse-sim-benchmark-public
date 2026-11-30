@@ -1,0 +1,51 @@
+# Unreal generated state
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.pdb
+
+# Generated content inside the UE project
+**/Content/Developers/
+
+# Generated benchmark output
+datasets/*
+!datasets/README.md
+artifacts/*
+!artifacts/README.md
+
+# Local tooling
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and local configuration files
+*.log
+*.tmp
+*.temp
+*.bak
+.env
+.env.*
+!.env.example

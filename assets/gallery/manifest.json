@@ -1,0 +1,361 @@
+{
+  "assets": {
+    "branding/hero-banner.png": {
+      "bytes": 505520,
+      "height": 640,
+      "sha256": "2fe73e2243fd01c6d31b16c72e0bc8a8fca2d511850a11941c2e84b4d159690c",
+      "width": 1280
+    },
+    "evidence/output-evidence.png": {
+      "bytes": 439819,
+      "height": 456,
+      "sha256": "bede1a6ba1d880c81e5263404898c4e047d7f43cc508729ff19ed0c76aab08b3",
+      "width": 1600
+    },
+    "evidence/source/ue-18-brick-grid-cam004-instance-masks.png": {
+      "bytes": 182208,
+      "height": 480,
+      "sha256": "9e4fa154c95d9f42909579b85aafbc216d7f7c2dcbebe9ecaf49674fc6eb45ec",
+      "width": 640
+    },
+    "evidence/source/ue-18-brick-grid-cam004-linear-depth.png": {
+      "bytes": 36023,
+      "height": 480,
+      "sha256": "5cde8500d7f4370910c5519b03363feda6cea02f93f9efa57d9d6e0e0a9fe488",
+      "width": 640
+    },
+    "evidence/source/ue-18-brick-grid-cam004-rgb.png": {
+      "bytes": 323152,
+      "height": 480,
+      "sha256": "9eb7199aaf0c9ab359c5da148ac10fafa9c0f76c055785c10c69dc0c48d0cda8",
+      "width": 640
+    },
+    "gallery/cards/complete-18-brick_grid.png": {
+      "bytes": 34248,
+      "height": 400,
+      "sha256": "052296ad4d8f6bb23153f1742055baf2c02d3b85c449a48d7c573d0e922c9dd2",
+      "width": 750
+    },
+    "gallery/cards/complete-24-tall_stack.png": {
+      "bytes": 37568,
+      "height": 400,
+      "sha256": "c4fa0eecb15550653e7ef96c877288a7be82b89784c046dbd51cd60b9df44223",
+      "width": 750
+    },
+    "gallery/cards/complete-36-tilted_neat.png": {
+      "bytes": 48402,
+      "height": 400,
+      "sha256": "2aa65ab3d6380dc144d90d86bba7847216e2bf9b1936c2764f954828c572fc15",
+      "width": 750
+    },
+    "gallery/cards/preview-18-long_aspect.png": {
+      "bytes": 35141,
+      "height": 400,
+      "sha256": "2fdd607252ce99014a1874ab454a50d6289e0810a9f57e3c91217e514e8fa37c",
+      "width": 750
+    },
+    "gallery/layout-highlights.png": {
+      "bytes": 944545,
+      "height": 940,
+      "sha256": "29a1139e9f203059083d7debedc49c9c0a8f98d18fb55a677e0e651b11f2b723",
+      "width": 1600
+    },
+    "gallery/layout-motion.gif": {
+      "bytes": 118240,
+      "height": 360,
+      "sha256": "f532604a9e03b4f0870419832484d62a13d77a061200b6f16b2946f430b8346f",
+      "width": 960
+    },
+    "gallery/layout-overview.png": {
+      "bytes": 591175,
+      "height": 1732,
+      "sha256": "25b980c8ab047177fea54ee407515572ee13a82d741251a53ecc10992e9815bc",
+      "width": 1600
+    },
+    "showcase/highlights/source/ue-18-brick-grid-second-view.jpg": {
+      "bytes": 61456,
+      "height": 480,
+      "sha256": "9e5f3d8a1744b44f4b2575bdd25ed116b0ff80cea2266f6ed6672760ea450d53",
+      "width": 640
+    },
+    "showcase/highlights/source/ue-18-long-aspect-second-view.jpg": {
+      "bytes": 85620,
+      "height": 480,
+      "sha256": "25c0064f595f9ae8f4680d073900d8274ac07d04ad39dd15412ecc0d58593413",
+      "width": 640
+    },
+    "showcase/highlights/source/ue-24-tall-stack-second-view.jpg": {
+      "bytes": 68361,
+      "height": 480,
+      "sha256": "13b291b0d50b1b8213183192c45b4fd685853247a0ad8ffdbd4247970916bea4",
+      "width": 640
+    },
+    "showcase/highlights/source/ue-36-tilted-neat-second-view.jpg": {
+      "bytes": 72637,
+      "height": 480,
+      "sha256": "c2010677e583adae4cda3f370616872431a17495c554f32c89798ae1f599030c",
+      "width": 640
+    },
+    "showcase/source/ue-18-brick-grid-cam002.png": {
+      "bytes": 334161,
+      "height": 480,
+      "sha256": "1f9ef3ad41bcc052c1c447d49545de4ed617f2ab974ab5f7ea354c44494a660c",
+      "width": 640
+    },
+    "showcase/source/ue-24-tall-stack-cam005.png": {
+      "bytes": 326628,
+      "height": 480,
+      "sha256": "5d5fbc80a0149b856e1b1dddc3ac4deff6981f57529ecaff8ccf313e34405747",
+      "width": 640
+    },
+    "showcase/source/ue-36-tilted-neat-cam005.png": {
+      "bytes": 340358,
+      "height": 480,
+      "sha256": "62cb4daa7ab4c3cebdd4f63d5fb0c7fd38b63b81088214e8a4fd4a570250e44e",
+      "width": 640
+    },
+    "showcase/ue-render-showcase.png": {
+      "bytes": 709218,
+      "height": 600,
+      "sha256": "16eb192fa9be4291c2634a8d21fd510aad1babcace8a98ff1d98fcaf7b5878c4",
+      "width": 1600
+    }
+  },
+  "config_sha256": "d35ea1b680cc88cc602b074b4ced2199ba9d71b35f1cf1b1273e7206d623c320",
+  "counts": {
+    "benchmark_complete": 3,
+    "preview_only_tbd": 17,
+    "total": 20
+  },
+  "evidence_sources": [
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "evidence/source/ue-18-brick-grid-cam004-rgb.png",
+      "camera": "cam_004",
+      "role": "rgb",
+      "scene_id": "tune_count_018_brick_grid",
+      "source_dataset_path": "datasets/warehouse_volume_audit_v1/min_split_run_d/scenes/tune_count_018_brick_grid/images/cam_004.png"
+    },
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "evidence/source/ue-18-brick-grid-cam004-instance-masks.png",
+      "camera": "cam_004",
+      "role": "instance_masks",
+      "scene_id": "tune_count_018_brick_grid",
+      "source_dataset_path": "datasets/warehouse_volume_audit_v1/min_split_run_d/scenes/tune_count_018_brick_grid/masks/*/cam_004.png"
+    },
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "evidence/source/ue-18-brick-grid-cam004-linear-depth.png",
+      "camera": "cam_004",
+      "role": "linear_depth",
+      "scene_id": "tune_count_018_brick_grid",
+      "source_dataset_path": "datasets/warehouse_volume_audit_v1/min_split_run_d/scenes/tune_count_018_brick_grid/depth/cam_004.exr"
+    }
+  ],
+  "generator": "tools/render_readme_assets.py",
+  "highlight_sources": [
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "showcase/highlights/source/ue-18-brick-grid-second-view.jpg",
+      "scene_id": "tune_count_018_brick_grid",
+      "source_kind": "second_view",
+      "source_preview_path": "artifacts/warehouse_volume_audit_v1/preview_bundle_run_d/previews/tune_count_018_brick_grid/second_view.jpg"
+    },
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "showcase/highlights/source/ue-24-tall-stack-second-view.jpg",
+      "scene_id": "validation_count_024_tall_stack",
+      "source_kind": "second_view",
+      "source_preview_path": "artifacts/warehouse_volume_audit_v1/preview_bundle_run_d/previews/validation_count_024_tall_stack/second_view.jpg"
+    },
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "showcase/highlights/source/ue-18-long-aspect-second-view.jpg",
+      "scene_id": "tune_count_018_long_aspect",
+      "source_kind": "second_view",
+      "source_preview_path": "artifacts/warehouse_volume_audit_v1/preview_bundle_run_d/previews/tune_count_018_long_aspect/second_view.jpg"
+    },
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "showcase/highlights/source/ue-36-tilted-neat-second-view.jpg",
+      "scene_id": "held_out_count_036_tilted_neat",
+      "source_kind": "second_view",
+      "source_preview_path": "artifacts/warehouse_volume_audit_v1/preview_bundle_run_d/previews/held_out_count_036_tilted_neat/second_view.jpg"
+    }
+  ],
+  "policy": "UE render showcase and photographic layout highlights use actual RGB output from active CC-BY 4.0 packages only. Output evidence shows actual RGB, per-object masks, and linear depth from the same benchmark-complete scene. The 20-scene overview remains an original, non-metric schematic.",
+  "render_sources": [
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "showcase/source/ue-18-brick-grid-cam002.png",
+      "camera": "cam_002",
+      "scene_id": "tune_count_018_brick_grid",
+      "source_dataset_path": "datasets/warehouse_volume_audit_v1/min_split_run_d/scenes/tune_count_018_brick_grid/images/cam_002.png"
+    },
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "showcase/source/ue-24-tall-stack-cam005.png",
+      "camera": "cam_005",
+      "scene_id": "validation_count_024_tall_stack",
+      "source_dataset_path": "datasets/warehouse_volume_audit_v1/min_split_run_d/scenes/validation_count_024_tall_stack/images/cam_005.png"
+    },
+    {
+      "asset_license": "CC-BY-4.0",
+      "asset_path": "showcase/source/ue-36-tilted-neat-cam005.png",
+      "camera": "cam_005",
+      "scene_id": "held_out_count_036_tilted_neat",
+      "source_dataset_path": "datasets/warehouse_volume_audit_v1/min_split_run_d/scenes/held_out_count_036_tilted_neat/images/cam_005.png"
+    }
+  ],
+  "representatives": [
+    "tune_count_018_brick_grid",
+    "validation_count_024_tall_stack",
+    "tune_count_018_long_aspect",
+    "held_out_count_036_tilted_neat"
+  ],
+  "scenes": [
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 12,
+      "layout_variant": "brick_grid",
+      "scene_id": "tune_count_012_brick_grid",
+      "split": "tune"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 12,
+      "layout_variant": "tall_stack",
+      "scene_id": "tune_count_012_tall_stack",
+      "split": "tune"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 12,
+      "layout_variant": "long_aspect",
+      "scene_id": "tune_count_012_long_aspect",
+      "split": "tune"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 12,
+      "layout_variant": "tilted_neat",
+      "scene_id": "tune_count_012_tilted_neat",
+      "split": "tune"
+    },
+    {
+      "benchmark_status": "benchmark_complete",
+      "expected_count": 18,
+      "layout_variant": "brick_grid",
+      "scene_id": "tune_count_018_brick_grid",
+      "split": "tune"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 18,
+      "layout_variant": "tall_stack",
+      "scene_id": "tune_count_018_tall_stack",
+      "split": "tune"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 18,
+      "layout_variant": "long_aspect",
+      "scene_id": "tune_count_018_long_aspect",
+      "split": "tune"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 18,
+      "layout_variant": "tilted_neat",
+      "scene_id": "tune_count_018_tilted_neat",
+      "split": "tune"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 24,
+      "layout_variant": "brick_grid",
+      "scene_id": "validation_count_024_brick_grid",
+      "split": "validation"
+    },
+    {
+      "benchmark_status": "benchmark_complete",
+      "expected_count": 24,
+      "layout_variant": "tall_stack",
+      "scene_id": "validation_count_024_tall_stack",
+      "split": "validation"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 24,
+      "layout_variant": "long_aspect",
+      "scene_id": "validation_count_024_long_aspect",
+      "split": "validation"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 24,
+      "layout_variant": "tilted_neat",
+      "scene_id": "validation_count_024_tilted_neat",
+      "split": "validation"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 30,
+      "layout_variant": "brick_grid",
+      "scene_id": "validation_count_030_brick_grid",
+      "split": "validation"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 30,
+      "layout_variant": "tall_stack",
+      "scene_id": "validation_count_030_tall_stack",
+      "split": "validation"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 30,
+      "layout_variant": "long_aspect",
+      "scene_id": "validation_count_030_long_aspect",
+      "split": "validation"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 30,
+      "layout_variant": "tilted_neat",
+      "scene_id": "validation_count_030_tilted_neat",
+      "split": "validation"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 36,
+      "layout_variant": "brick_grid",
+      "scene_id": "held_out_count_036_brick_grid",
+      "split": "held_out"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 36,
+      "layout_variant": "tall_stack",
+      "scene_id": "held_out_count_036_tall_stack",
+      "split": "held_out"
+    },
+    {
+      "benchmark_status": "preview_only_tbd",
+      "expected_count": 36,
+      "layout_variant": "long_aspect",
+      "scene_id": "held_out_count_036_long_aspect",
+      "split": "held_out"
+    },
+    {
+      "benchmark_status": "benchmark_complete",
+      "expected_count": 36,
+      "layout_variant": "tilted_neat",
+      "scene_id": "held_out_count_036_tilted_neat",
+      "split": "held_out"
+    }
+  ],
+  "schema_version": "warehouse-readme-assets-v1",
+  "source_config": "configs/warehouse_volume_audit_v1.json"
+}
